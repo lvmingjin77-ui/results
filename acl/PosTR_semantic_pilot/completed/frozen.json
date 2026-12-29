@@ -1,0 +1,15 @@
+{
+  "cases.jsonl": "70c2c9aefaae4c07bd3c84d24c16b18525eb4f810782a1a61ac48a3ccd00e38a",
+  "config/deepseek.json": "5952f705aa7f23240ec3a8aeb6a3fa3fd070145168f47c5392fa527c1bd82264",
+  "config/gpt.json": "2ecf2046b7089e5c9382ebec713c5d0e707ff8679d4edea9fe8301f65cf0c963",
+  "config/grok.json": "6a7740ab3edccb1ac256d6bde8ad16a13f07e40cb010e307eb0cc0c232f3cb82",
+  "config/kimi.json": "e865b4cc542927d6d8e2bc9a7c289419d5034f866770a63d952a86e33bba412c",
+  "config/qwen.json": "83fc5506b077e7e2ccd16c2b007ad50a516c3cd7ca8977ee44b577fe373da758",
+  "originals.jsonl": "4aa410a895028e684b809466a9db089798000dafd680ec273c11d818e34ffbfe",
+  "prepare.py": "72b15582b0327288c07c443bec778ab09cba53c52d279f8168c17e83189990fa",
+  "protocol.py": "1911408ebef750eae4847e3c1db2a1b8555441802d7520455b8f4b861a01070a",
+  "requests.jsonl": "107a3cdfbfe5601a4d6be3dca7c5ab8efee3b04f044082b97d138023d8ed92e3",
+  "review.csv": "5e800b85afd2c554ac4968d077c6cc0ae00c743e03f252c764149e49903668cd",
+  "schedule.jsonl": "8ed9918b580d35ccab8ae5be0b21291db0bbbde30c9ef77bf666ca70463bf5c2",
+  "score.py": "821436885af2be7d50904a3eaee47bbab94d1566b43d1eac0d8cc2780edadb58"
+}

@@ -1,0 +1,67 @@
+[
+  {
+    "model": "gpt",
+    "attempts": 270,
+    "valid": 270,
+    "invalid": 0,
+    "errors": 0,
+    "all_three_probability_vectors_equal": {
+      "original": 0,
+      "repeat": 0,
+      "paraphrase": 0,
+      "edit": 0
+    }
+  },
+  {
+    "model": "deepseek",
+    "attempts": 288,
+    "valid": 270,
+    "invalid": 18,
+    "errors": 0,
+    "all_three_probability_vectors_equal": {
+      "original": 0,
+      "repeat": 0,
+      "paraphrase": 0,
+      "edit": 0
+    }
+  },
+  {
+    "model": "qwen",
+    "attempts": 271,
+    "valid": 270,
+    "invalid": 1,
+    "errors": 0,
+    "all_three_probability_vectors_equal": {
+      "original": 0,
+      "repeat": 0,
+      "paraphrase": 0,
+      "edit": 0
+    }
+  },
+  {
+    "model": "grok",
+    "attempts": 270,
+    "valid": 270,
+    "invalid": 0,
+    "errors": 0,
+    "all_three_probability_vectors_equal": {
+      "original": 0,
+      "repeat": 1,
+      "paraphrase": 0,
+      "edit": 0
+    }
+  },
+  {
+    "model": "kimi",
+    "attempts": 293,
+    "valid": 270,
+    "invalid": 23,
+    "errors": 0,
+    "all_three_probability_vectors_equal": {
+      "original": 1,
+      "repeat": 2,
+      "paraphrase": 1,
+      "edit": 0
+    }
+  }
+]
