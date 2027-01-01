@@ -9,8 +9,9 @@
 | [03 · next](03_next/) | 跨窗口迁移与语言增量 | [PosTR_next.zip](03_next/PosTR_next.zip) |
 | [04 · bounds](04_bounds/) | 条件转移的识别与复现 | [PosTR_bounds.zip](04_bounds/PosTR_bounds.zip) |
 | [05 · reveal](05_reveal/) | 时点、跨厂商复现与先判断再揭示 | [PosTR_05.zip](05_reveal/PosTR_05.zip) |
+| [06 · team](06_team/) | 短提示与团队边际贡献 | [PosTR_06.zip](06_team/PosTR_06.zip) |
 
-后续研究沿用 `06_主题名/` 格式，逐轮追加，保留既有记录。
+后续研究沿用 `07_主题名/` 格式，逐轮追加，保留既有记录。
 
 ## 归档与采集材料
 
