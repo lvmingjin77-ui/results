@@ -18,8 +18,9 @@
 | [12 · tables](12_tables/) | 12 项对照与开发回放 | [12 张表](12_tables/PosTR_12.xlsx) |
 | [13 · rank](13_rank/) | 开发排名拟合与时间冻结复核 | [Excel](13_rank/PosTR_13.xlsx) |
 | [14 · windows](14_windows/) | 逐模型滚动复核与重训对照 | [三张表](14_windows/PosTR_14.xlsx) |
+| [15 · replay](15_replay/) | 统一反向修正与滚动开发回放 | [三张表](15_replay/PosTR_15.xlsx) |
 
-后续研究沿用 `15_主题名/` 格式，逐轮追加，保留既有记录。
+后续研究沿用 `16_主题名/` 格式，逐轮追加，保留既有记录。
 
 ## 归档与采集材料
 
