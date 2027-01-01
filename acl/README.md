@@ -17,8 +17,9 @@
 | [11 · evidence](11_evidence/) | 采样噪声、跨轮相消与岭回归对照 | [PosTR_11.zip](11_evidence/PosTR_11.zip) |
 | [12 · tables](12_tables/) | 12 项对照与开发回放 | [12 张表](12_tables/PosTR_12.xlsx) |
 | [13 · rank](13_rank/) | 开发排名拟合与时间冻结复核 | [Excel](13_rank/PosTR_13.xlsx) |
+| [14 · windows](14_windows/) | 逐模型滚动复核与重训对照 | [三张表](14_windows/PosTR_14.xlsx) |
 
-后续研究沿用 `14_主题名/` 格式，逐轮追加，保留既有记录。
+后续研究沿用 `15_主题名/` 格式，逐轮追加，保留既有记录。
 
 ## 归档与采集材料
 
