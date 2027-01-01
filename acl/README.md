@@ -12,8 +12,9 @@
 | [06 · team](06_team/) | 短提示与团队边际贡献 | [PosTR_06.zip](06_team/PosTR_06.zip) |
 | [07 · decision](07_decision/) | 专业短提示与团队仓位修正 | [PosTR_07.zip](07_decision/PosTR_07.zip) |
 | [08 · implementation](08_implementation/) | 原稿代码优化与同口径回放 | [PosTR_08.zip](08_implementation/PosTR_08.zip) |
+| [09 · tables](09_tables/) | 同口径收益、消融与仓位映射 | [PosTR_09.zip](09_tables/PosTR_09.zip) |
 
-后续研究沿用 `09_主题名/` 格式，逐轮追加，保留既有记录。
+后续研究沿用 `10_主题名/` 格式，逐轮追加，保留既有记录。
 
 ## 归档与采集材料
 
