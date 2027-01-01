@@ -1,0 +1,16 @@
+# PosTR 研究记录
+
+每轮独立归档。点击轮次查看中文说明，ZIP 内含代码和结果。以下均为开发研究，不是正式论文结果。
+
+| 轮次 | 研究问题 | 研究包 |
+|---|---|---|
+| [01 · rethink](01_rethink/) | 采样噪声与角色信息 | [PosTR_rethink.zip](01_rethink/PosTR_rethink.zip) |
+| [02 · rebuild](02_rebuild/) | 证据修订式 Trader 与聚合 | [PosTR_rebuild.zip](02_rebuild/PosTR_rebuild.zip) |
+| [03 · next](03_next/) | 跨窗口迁移与语言增量 | [PosTR_next.zip](03_next/PosTR_next.zip) |
+| [04 · bounds](04_bounds/) | 条件转移的识别与复现 | [PosTR_bounds.zip](04_bounds/PosTR_bounds.zip) |
+
+后续研究沿用 `05_主题名/` 格式，逐轮追加，保留既有记录。
+
+## 归档与采集材料
+
+保留原路径，供评分脚本引用：[v2](PosTR_v2.zip) · [v3](PosTR_v3.zip) · [语义干预](PosTR_semantic_pilot/) · [语义干预结果](PosTR_semantic_pilot_results.zip) · [上游 pilot](PosTR_Pilot_Upstream_v2/)

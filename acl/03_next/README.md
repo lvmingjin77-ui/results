@@ -1,3 +1,5 @@
+[返回研究索引](../README.md) · [下载本轮代码与结果](PosTR_next.zip)
+
 # PosTR：三轮方法重构与离线验证
 
 本次文件：PosTR_rethink.zip（噪声、历史复核、重读），PosTR_rebuild.zip（论文核对、调研、两阶段 Trader、聚合与消融），PosTR_next.zip（本轮五组实测）。前两包先读 technical.md。本轮没有新增模型回答。所有窗口过去都看过，属于开发回放。旧提示针对收盘，不能替代重构版 Trader 的真实次开采集。
