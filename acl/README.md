@@ -15,8 +15,9 @@
 | [09 · tables](09_tables/) | 同口径收益、消融与仓位映射 | [PosTR_09.zip](09_tables/PosTR_09.zip) |
 | [10 · peer](10_peer/) | 连续概率相消与硬目标修正 | [PosTR_10.zip](10_peer/PosTR_10.zip) |
 | [11 · evidence](11_evidence/) | 采样噪声、跨轮相消与岭回归对照 | [PosTR_11.zip](11_evidence/PosTR_11.zip) |
+| [12 · tables](12_tables/) | 12 项对照与开发回放 | [12 张表](12_tables/PosTR_12.xlsx) |
 
-后续研究沿用 `12_主题名/` 格式，逐轮追加，保留既有记录。
+后续研究沿用 `13_主题名/` 格式，逐轮追加，保留既有记录。
 
 ## 归档与采集材料
 
